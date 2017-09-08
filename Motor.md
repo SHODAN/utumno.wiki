@@ -1,4 +1,4 @@
 * libgdx (java)
-* monkeyx (skrivet i monkey)
+* monkeyx (skrivet i monkeyx)
 * löve (lua)
 * SDL2 (API)
